@@ -1,0 +1,21 @@
+@tailwind base;
+
+@tailwind components;
+
+@tailwind utilities;
+
+/*Input validation Error degine below input tags */
+.showError {
+  border-color: #a94442 !important;
+  color: #a94442 !important;
+  margin-bottom: 15px;
+}
+.no{
+  border: none!important;
+}
+.no:visited{
+  border: none!important;
+}
+.about-page{
+background-image: url('../img/about-bg.jpg');
+}
