@@ -1,5 +1,3 @@
 {
-    "mongoURI":
-    "mongodb+srv://rtc:rtcdbpassword@rtc.r8wto.mongodb.net/myFirstDatabase?retryWrites=true&w=majority"
-
+  "mongoURI": ""
 }
