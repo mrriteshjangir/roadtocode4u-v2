@@ -23,3 +23,8 @@ yarn-debug.log*
 yarn-error.log*
 
 commit.sh
+
+# Local configuration (never commit credentials)
+.env
+.env.*
+!.env.example
